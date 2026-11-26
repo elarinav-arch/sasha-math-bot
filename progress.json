@@ -788,6 +788,14 @@
           "attemptedSlots": [
             "evening"
           ]
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 0,
+          "stars": 0,
+          "attemptedSlots": [
+            "evening"
+          ]
         }
       ],
       "streak": 0,
@@ -2784,6 +2792,14 @@
           "attemptedSlots": [
             "evening"
           ]
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 0,
+          "stars": 0,
+          "attemptedSlots": [
+            "evening"
+          ]
         }
       ],
       "streak": 0,
@@ -2809,9 +2825,9 @@
     }
   },
   "weeklyGoal": {
-    "weekStart": "2026-11-16",
+    "weekStart": "2026-11-23",
     "trophyAwarded": false
   },
   "trophyCards": [],
-  "lastEveningWrapUp": "2026-11-22"
+  "lastEveningWrapUp": "2026-11-26"
 }
